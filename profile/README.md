@@ -5,16 +5,19 @@
 
 # Harch Security
 
-**Open cybersecurity AI.** Foundation models, evaluations and tooling for
-authorized security testing — built by Harch Security (Harch Corp).
+**Cybersecurity AI, engineered in-house.** Proprietary foundation models,
+open evaluation harnesses and tooling for authorized security testing —
+built by Harch Security (Harch Corp).
 
 - Website: **https://harchsecurity.tech**
 - Contact: amineharchelkorane5@gmail.com
 
 ## The model family
 
-HARCH-ZERO is our open cybersecurity foundation model, built on
-GLM-5.3-Flash, and every specialist is derived from it:
+HARCH-ZERO is our proprietary cybersecurity foundation model, built on
+GLM-5.3-Flash, and every specialist is derived from it. The weights are
+Harch Security property and are served through our protected gateway —
+never published as open weights:
 
 | Model | Role | Repository |
 | --- | --- | --- |
@@ -41,7 +44,10 @@ GLM-5.3-Flash, and every specialist is derived from it:
   measured and published with configs (HarchSecBench).
 - **100% signed commits** — every repository enforces verified signatures on
   `main`.
-- **Open by default** — Apache-2.0, reproducible builds, public model cards.
+- **Proprietary models, transparent methods** — model weights and adapters
+  are Harch Security property, hosted privately and served through our
+  protected gateway. Evaluation harnesses and client tooling are Apache-2.0
+  so customers and researchers can verify our methods.
 
 ## Engagement & collaboration
 
